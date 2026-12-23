@@ -49,7 +49,7 @@ public class AwakenGui extends ElysiumGui {
             .build());
 
         // ── Mũi tên chỉ hướng (Slot 13) ───────────────────────────────────────
-        fill(13, new ItemBuilder(Material.CHAIN)
+        fill(13, new ItemBuilder(Material.IRON_CHAIN)
             .name("&c&lĐANG PHONG ẤN")
             .lore(
                 "&7Sức mạnh thực sự vẫn đang ngủ say.",
